@@ -1,6 +1,6 @@
 <div align="center">
 
-# digitwin
+# shear-building-digital-twin
 
 ### A digital twin of a five-storey shear-building test specimen
 **SolidWorks → URDF → Gazebo / RViz** · ROS 2 Jazzy
@@ -57,8 +57,10 @@ My PhD validated a multi-camera vision system that measures the floor displaceme
 
 ## Run (ROS 2 Jazzy)
 
+The ROS 2 package inside this repository is named `digitwin`.
+
 ```bash
-cd ~/ros2_ws/src && git clone https://github.com/ammarajmal/digitwin.git
+cd ~/ros2_ws/src && git clone https://github.com/ammarajmal/shear-building-digital-twin.git
 cd ~/ros2_ws && colcon build --packages-select digitwin && source install/setup.bash
 
 ros2 launch digitwin robot_state_publisher.launch.py
