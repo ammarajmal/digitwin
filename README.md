@@ -12,16 +12,19 @@
 
 </div>
 
+<p align="center">
+  <img src="docs/physical_digital_twin.gif" width="560" alt="Physical shear building on the shaking table with camera-tracked floors (left) and its digital twin moving with it (right)">
+  <br><sub><b>Physical ↔ digital:</b> the specimen on the shaking table with camera-tracked floors (left) and the digital building following the same motion (right).</sub>
+</p>
+
 <table>
 <tr>
-<td align="center" width="22%"><img src="docs/solidworks_model.png" height="320" alt="SolidWorks model of the five-storey shear building"></td>
-<td align="center" width="36%"><img src="docs/gazebo_sim.gif" height="320" alt="Gazebo simulation of the shear building on a shaking table"></td>
-<td align="center" width="42%"><img src="docs/real_vs_twin.jpg" height="320" alt="Physical specimen on the shaking table next to its RViz twin"></td>
+<td align="center" width="30%"><img src="docs/solidworks_model.png" height="300" alt="SolidWorks model of the five-storey shear building"></td>
+<td align="center" width="70%"><img src="docs/real_vs_twin.jpg" height="300" alt="Physical specimen on the shaking table next to its RViz model"></td>
 </tr>
 <tr>
-<td align="center"><sub><b>1 · CAD</b><br>SolidWorks model of the specimen</sub></td>
-<td align="center"><sub><b>2 · Simulation</b><br>Gazebo, base excitation</sub></td>
-<td align="center"><sub><b>3 · Twin</b><br>physical specimen ↔ RViz model</sub></td>
+<td align="center"><sub><b>CAD</b> · SolidWorks model of the specimen</sub></td>
+<td align="center"><sub><b>Twin</b> · physical specimen and its RViz model</sub></td>
 </tr>
 </table>
 
