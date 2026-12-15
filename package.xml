@@ -3,7 +3,7 @@
 <package format="3">
   <name>digitwin</name>
   <version>0.0.0</version>
-  <description>TODO: Package description</description>
+  <description>URDF model of a five-storey shear-building specimen for RViz visualisation</description>
   <maintainer email="ammarajml@gmail.com">ammar</maintainer>
   <license>TODO: License declaration</license>
 
